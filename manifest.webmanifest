@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "هم‌قدم | برنامه‌ریزی دانش‌آموز",
+  "short_name": "هم‌قدم",
+  "description": "برنامه‌ریزی درس، تکلیف، استراحت و کارهای روزمره",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#f3f7f4",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
